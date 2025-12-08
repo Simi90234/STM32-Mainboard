@@ -57,16 +57,14 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define RS485_TRANSMIT_Pin GPIO_PIN_12
+#define RS485_TRANSMIT_GPIO_Port GPIOF
 #define ADS1_CS_Pin GPIO_PIN_13
 #define ADS1_CS_GPIO_Port GPIOF
 #define ADS2_CS_Pin GPIO_PIN_14
 #define ADS2_CS_GPIO_Port GPIOF
 #define ADS_RESET_Pin GPIO_PIN_15
 #define ADS_RESET_GPIO_Port GPIOF
-#define ADS1_DRDY_Pin GPIO_PIN_2
-#define ADS1_DRDY_GPIO_Port GPIOD
-#define ADS2_DRDY_Pin GPIO_PIN_3
-#define ADS2_DRDY_GPIO_Port GPIOD
 
 /* USER CODE BEGIN Private defines */
 
